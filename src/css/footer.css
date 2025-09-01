@@ -1,0 +1,12 @@
+footer{
+    background-color: rgb(66, 17, 112);
+    padding: 2rem;
+}
+
+footer strong{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 2rem;
+}

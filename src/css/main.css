@@ -1,0 +1,68 @@
+input{
+    width: 20rem;
+    height: 4rem;
+    border-radius: 20rem;
+    float: inline-end;
+    margin: 3rem;
+    padding-left: 1rem;
+}
+
+input::placeholder{
+    font-size: 1.3rem;
+    color: rgb(228, 218, 218);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 100;
+}
+
+button{
+    padding: 1rem;
+    border: none;
+    border-radius: 3rem;
+    color: white;
+    background-color: rgb(221, 44, 89);
+    font-size: 1.2rem;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    box-shadow: 0 0 10px 0 rgb(212, 19, 19);
+    margin: 3rem 0 0 2.5rem;
+    cursor: pointer;
+}
+
+.prodContainer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    gap: 40px;
+    padding: 100px;
+    margin-top: 5rem;
+}
+
+.productCard{
+    display: flex;
+    flex-direction: column;
+    width: 15rem;
+    padding: 2rem;
+    box-shadow: 0 0 10px 0 rgb(172, 164, 194);
+    border-radius: 2rem;
+    position: relative;
+}
+
+.productCard img{
+    width: 100%;
+}
+
+.productCard h2{
+    font-size: 1.5rem;
+    text-align: center;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    line-height: 2.5rem;
+}
+
+.productCard p{
+    position: absolute;
+    top: -0.2rem;
+    right: 1rem;
+    font-size: 1.2rem;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    background-color:  rgb(115, 101, 163);
+    color: white;
+}
